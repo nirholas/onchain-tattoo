@@ -2,7 +2,7 @@
   "slug": "onchain-tattoo",
   "name": "Onchain Tattoo",
   "kind": "proof",
-  "description": "Create compact symbolic SVGs with an immutable meaning and ownership statement.",
+  "description": "Static browser tool that wraps a claim or meaning statement in a SHA-256 hashed JSON envelope with a fixed verification label list and a 4,096-byte Solana v1 meter. It draws no SVG, signs nothing and writes nothing to a chain.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

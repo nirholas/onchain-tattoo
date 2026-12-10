@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "onchain-tattoo"
-abstract: "Create compact symbolic SVGs with an immutable meaning and ownership statement."
+abstract: "Static browser tool that wraps a claim or meaning statement in a SHA-256 hashed JSON envelope with a fixed verification label list and a 4,096-byte Solana v1 meter. It draws no SVG, signs nothing and writes nothing to a chain."
 repository-code: "https://github.com/nirholas/onchain-tattoo"
-url: "https://three.ws"
+url: "https://nirholas.github.io/onchain-tattoo/"
 authors:
   - name: three.ws
     website: "https://three.ws"

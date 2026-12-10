@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create compact symbolic SVGs with an immutable meaning and ownership statement.
+Wrap a claim or meaning statement in a hashed JSON envelope (`claim` plus a fixed `verification` label list) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It draws no SVG and writes nothing to a chain.
 
 ## User flow
 
